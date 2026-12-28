@@ -3,6 +3,10 @@
 ![Şah-ı Nakşibend Hazretleri — Kasr-ı Ârifân Banner](./assets/hero-banner.svg)
 
 # 📜 Bahaüddin Nakşibend Arşivi (`bahauddin-naksibend-arsivi`)
+
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 ### *Peygamberî Bir Mirasın İzi: Şah-ı Nakşibend Hazretleri ve Gönül Düsturları*
 
 [![Silsile-i Zeheb](https://img.shields.io/badge/Silsile--i%20Zeheb-Alt%C4%B1n%20Silsile-d4af37?style=for-the-badge)](./02_Silsile-i_Zeheb/Tam_Silsile_Tablosu.md)
